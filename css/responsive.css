@@ -1,0 +1,466 @@
+/* ============================================
+   TABLET SCREENS (768px - 1023px)
+   ============================================ */
+@media (max-width: 1023px) {
+    :root {
+        --font-size-4xl: 2.5rem;
+        --font-size-3xl: 2rem;
+        --font-size-2xl: 1.5rem;
+        --spacing-2xl: 3rem;
+    }
+
+    .hero-content {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-xl);
+    }
+
+    .hero-title {
+        font-size: var(--font-size-3xl);
+    }
+
+    .hero-image {
+        max-width: 350px;
+    }
+
+    .about-content {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-xl);
+    }
+
+    .experience-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .skills-container {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-content {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-xl);
+    }
+
+    .nav-menu {
+        gap: var(--spacing-lg);
+    }
+
+    .nav-link {
+        font-size: var(--font-size-xs);
+    }
+}
+
+/* ============================================
+   MOBILE SCREENS (480px - 767px)
+   ============================================ */
+@media (max-width: 767px) {
+    :root {
+        --font-size-4xl: 2rem;
+        --font-size-3xl: 1.5rem;
+        --font-size-2xl: 1.25rem;
+        --spacing-2xl: 2rem;
+        --spacing-xl: 1.5rem;
+        --spacing-lg: 1rem;
+    }
+
+  /* Navigation */
+    .hamburger {
+        display: flex;
+    }
+
+    .nav-menu {
+        position: fixed;
+        left: -100%;
+        top: 70px;
+        flex-direction: column;
+        background-color: rgba(10, 14, 39, 0.98);
+        width: 100%;
+        text-align: center;
+        transition: 0.3s;
+        gap: 0;
+        padding: var(--spacing-lg) 0;
+    }
+
+    .nav-menu.active {
+        left: 0;
+    }
+
+    .nav-link {
+        display: block;
+        padding: var(--spacing-md) 0;
+        font-size: var(--font-size-base);
+    }
+
+    .nav-logo {
+        font-size: var(--font-size-lg);
+    }
+
+    /* Hero Section */
+    section {
+        min-height: auto;
+        padding: var(--spacing-xl) 0;
+    }
+
+    .hero {
+        padding-top: 100px;
+        min-height: auto;
+    }
+
+    .hero-title {
+        font-size: var(--font-size-2xl);
+    }
+
+    .hero-subtitle {
+        font-size: var(--font-size-base);
+    }
+
+    .hero-description {
+        font-size: var(--font-size-sm);
+    }
+
+    .hero-stats {
+        gap: var(--spacing-lg);
+        flex-wrap: wrap;
+    }
+
+    .hero-cta {
+        flex-direction: column;
+    }
+
+    .cta-button {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .hero-social {
+        flex-wrap: wrap;
+    }
+
+    .hero-image {
+        max-width: 250px;
+    }
+
+    /* Section Header */
+    .section-title {
+        font-size: var(--font-size-2xl);
+    }
+
+    .section-subtitle {
+        font-size: var(--font-size-base);
+    }
+
+    /* About Section */
+    .about-features {
+        grid-template-columns: 1fr;
+    }
+
+    .about-timeline {
+        padding-left: var(--spacing-lg);
+    }
+
+    .timeline-marker {
+        left: -22px;
+    }
+
+    /* Experience Cards */
+    .experience-header {
+        flex-wrap: wrap;
+    }
+
+    .experience-highlights li {
+        font-size: var(--font-size-xs);
+    }
+
+    /* Projects */
+    .projects-filter {
+        gap: var(--spacing-sm);
+    }
+
+    .filter-btn {
+        padding: 6px 16px;
+        font-size: var(--font-size-xs);
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-image-container {
+        height: 200px;
+    }
+
+    /* Skills */
+    .icons-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: var(--spacing-md);
+    }
+
+    .tech-icon {
+        height: 60px;
+        font-size: var(--font-size-lg);
+    }
+
+    /* Certifications */
+    .certifications-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Contact */
+    .contact-form {
+        padding: var(--spacing-lg);
+    }
+
+    .contact-details {
+        gap: var(--spacing-md);
+    }
+
+    .contact-social {
+        flex-direction: column;
+    }
+
+    .social-btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    /* Footer */
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-lg);
+    }
+
+    /* Back to Top */
+    .back-to-top {
+        width: 45px;
+        height: 45px;
+        bottom: 20px;
+        right: 20px;
+        font-size: var(--font-size-base);
+    }
+
+    /* Container */
+    .container {
+        padding: 0 var(--spacing-md);
+    }
+
+    .nav-container {
+        padding: 0 var(--spacing-md);
+    }
+}
+
+/* ============================================
+   SMALL MOBILE SCREENS (< 480px)
+   ============================================ */
+@media (max-width: 479px) {
+    :root {
+        --font-size-4xl: 1.75rem;
+        --font-size-3xl: 1.25rem;
+        --font-size-2xl: 1.1rem;
+        --spacing-2xl: 1.5rem;
+        --spacing-xl: 1rem;
+        --spacing-lg: 0.75rem;
+    }
+
+    .navbar {
+        padding: var(--spacing-sm) 0;
+    }
+
+    .hero {
+        padding-top: 80px;
+    }
+
+    .hero-label {
+        font-size: var(--font-size-xs);
+        padding: 6px 12px;
+    }
+
+    .hero-title {
+        font-size: var(--font-size-xl);
+        gap: var(--spacing-sm);
+    }
+
+    .hero-subtitle {
+        font-size: var(--font-size-sm);
+    }
+
+    .hero-stats {
+        flex-direction: column;
+        gap: var(--spacing-md);
+    }
+
+    .stat-number {
+        font-size: var(--font-size-2xl);
+    }
+
+    .hero-image {
+        max-width: 200px;
+    }
+
+    .scroll-indicator {
+        bottom: 15px;
+    }
+
+    .section-title {
+        font-size: var(--font-size-xl);
+    }
+
+    .about-heading {
+        font-size: var(--font-size-lg);
+    }
+
+    .about-paragraph {
+        font-size: var(--font-size-xs);
+    }
+
+    .experience-card {
+        padding: var(--spacing-lg);
+    }
+
+    .company-logo {
+        width: 40px;
+        height: 40px;
+        font-size: var(--font-size-lg);
+    }
+
+    .experience-title {
+        font-size: var(--font-size-base);
+    }
+
+    .project-info {
+        padding: var(--spacing-lg);
+    }
+
+    .project-title {
+        font-size: var(--font-size-base);
+    }
+
+    .project-description {
+        font-size: var(--font-size-xs);
+    }
+
+    .skill-category-title {
+        font-size: var(--font-size-base);
+    }
+
+    .icons-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .contact-title {
+        font-size: var(--font-size-lg);
+    }
+
+    .detail-label {
+        font-size: var(--font-size-xs);
+    }
+
+    .footer-section h4 {
+        font-size: var(--font-size-sm);
+    }
+
+    .footer-bottom {
+        font-size: var(--font-size-xs);
+    }
+
+    section {
+        padding: var(--spacing-lg) 0;
+    }
+
+    .container {
+        padding: 0 var(--spacing-sm);
+    }
+
+    .nav-container {
+        padding: 0 var(--spacing-sm);
+    }
+}
+
+/* ============================================
+   LANDSCAPE MOBILE (Height < 600px)
+   ============================================ */
+@media (max-height: 600px) and (max-width: 767px) {
+    section {
+        min-height: auto;
+        padding: var(--spacing-lg) 0;
+    }
+
+    .hero {
+        min-height: auto;
+        padding: 80px 0 var(--spacing-lg);
+    }
+
+    .hero-content {
+        gap: var(--spacing-lg);
+    }
+
+    .scroll-indicator {
+        display: none;
+    }
+}
+
+/* ============================================
+   PRINT STYLES
+   ============================================ */
+@media print {
+    body {
+        background: white;
+        color: black;
+    }
+
+    .navbar,
+    .back-to-top,
+    .scroll-indicator,
+    .contact-form,
+    .background-animation {
+        display: none;
+    }
+
+    section {
+        page-break-inside: avoid;
+        break-inside: avoid;
+    }
+
+    a {
+        color: inherit;
+    }
+}
+
+/* ============================================
+   REDUCED MOTION
+   ============================================ */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+
+    html {
+        scroll-behavior: auto;
+    }
+}
+
+/* ============================================
+   DARK MODE FORCED
+   ============================================ */
+@media (prefers-color-scheme: dark) {
+    body {
+        background-color: var(--bg-dark);
+        color: var(--text-primary);
+    }
+}
+
+/* ============================================
+   HIGH DPI SCREENS
+   ============================================ */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+    body {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+}
